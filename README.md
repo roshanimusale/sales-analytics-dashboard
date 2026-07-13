@@ -1,6 +1,6 @@
 # Sales Dashboard in Microsoft Excel
 ## Project Overview
-This project demonstrates the complete process of cleaning a messy sales dataset and building an interactive dashboard using Microsoft Excel. The dataset contained missing values, duplicate records, inconsistent text, mixed date formats, and invalid entries. After cleaning the data, Pivot Tables, Pivot Charts, Slicers, and Timeline were used to create an interactive sales dashboard.
+### This project demonstrates the complete process of cleaning a messy sales dataset and building an interactive dashboard using Microsoft Excel. The dataset contained missing values, duplicate records, inconsistent text, mixed date formats, and invalid entries. After cleaning the data, Pivot Tables, Pivot Charts, Slicers, and Timeline were used to create an interactive sales dashboard.
 ---
 ## Tools Used
 - Microsoft Excel
@@ -92,7 +92,7 @@ Sales_Analytics_Dashboard/
 ---
 
 ## Outcome
-The cleaned dataset was transformed into an interactive Excel dashboard that enables quick analysis of sales performance using filters, charts, KPIs, and timelines.
+### The cleaned dataset was transformed into an interactive Excel dashboard that enables quick analysis of sales performance using filters, charts, KPIs, and timelines.
 ---
 ## Author
 ### Roshani Musale
