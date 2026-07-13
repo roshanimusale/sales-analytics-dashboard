@@ -97,4 +97,3 @@ Sales_Analytics_Dashboard/
 ## Author
 ### Roshani Musale
 ## GitHub: https://github.com/roshanimusale/sales-analytics-dashboard.git
-## Linkedln: https://linkedin.com/in/roshani-musale-1511b1345
